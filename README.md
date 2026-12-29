@@ -1,10 +1,16 @@
 # atlas-043-ctrlrx
 
-Enhanced CTRLR hardware synth editor & MIDI controller
+**Control surface** · Sequence linked MIDI controller movements.
+
+![Atlas 043 Control surface CLAP editor with Range, Register, Gate and Dynamics controls](docs/screenshot.png)
+
+[More in MIDI and tuning](https://github.com/offlineartisan/gedk-atlas#midi-and-tuning) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [damiensellier/CtrlrX](https://github.com/damiensellier/CtrlrX) (BSD-3-Clause) as a real-time stereo CLAP plugin (Sampler / MIDI / Utility) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Enhanced CTRLR hardware synth editor & MIDI controller
 
 ## Download (Linux & macOS CLAP)
 
